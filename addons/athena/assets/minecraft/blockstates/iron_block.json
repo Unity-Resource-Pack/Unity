@@ -1,0 +1,15 @@
+{
+    "variants": {
+        "": {
+            "model": "minecraft:block/iron_block"
+        }
+    },
+    "athena:loader": "athena:ctm",
+    "ctm_textures": {
+        "particle": "unity:block/ctm/iron_block/particle",
+        "empty": "unity:block/ctm/iron_block/empty",
+        "vertical": "unity:block/ctm/iron_block/vertical",
+        "horizontal": "unity:block/ctm/iron_block/horizontal",
+        "center": "unity:block/ctm/iron_block/center"
+    }
+}

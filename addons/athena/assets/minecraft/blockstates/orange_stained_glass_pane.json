@@ -1,0 +1,15 @@
+{
+    "variants": {
+        "": {
+            "model": "minecraft:block/air"
+        }
+    },
+    "athena:loader": "athena:pane_ctm",
+    "ctm_textures": {
+        "particle": "unity:block/ctm/orange_stained_glass_pane/particle",
+        "empty": "unity:block/ctm/orange_stained_glass_pane/empty",
+        "vertical": "unity:block/ctm/orange_stained_glass_pane/vertical",
+        "horizontal": "unity:block/ctm/orange_stained_glass_pane/horizontal",
+        "center": "unity:block/ctm/orange_stained_glass_pane/center"
+    }
+}

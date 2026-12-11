@@ -1,0 +1,15 @@
+{
+    "variants": {
+        "": {
+            "model": "minecraft:block/glass"
+        }
+    },
+    "athena:loader": "athena:ctm",
+    "ctm_textures": {
+        "particle": "unity:block/ctm/glass/particle",
+        "empty": "unity:block/ctm/glass/empty",
+        "vertical": "unity:block/ctm/glass/vertical",
+        "horizontal": "unity:block/ctm/glass/horizontal",
+        "center": "unity:block/ctm/glass/center"
+    }
+}

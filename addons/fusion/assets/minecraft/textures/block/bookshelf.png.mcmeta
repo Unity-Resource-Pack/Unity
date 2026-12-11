@@ -1,0 +1,9 @@
+{
+    "fusion": {
+        "type": "connecting",
+        "layout": "horizontal",
+        "connections": {
+            "type": "is_same_block"
+        }
+    }
+}

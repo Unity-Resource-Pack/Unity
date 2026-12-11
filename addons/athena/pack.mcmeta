@@ -1,0 +1,7 @@
+{
+    "pack": {
+        "description": "Unity: connected textures\n§7Needs Athena, goes above Unity",
+        "min_format": [97, 1],
+        "max_format": 104
+    }
+}

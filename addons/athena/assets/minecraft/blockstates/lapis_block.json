@@ -1,0 +1,15 @@
+{
+    "variants": {
+        "": {
+            "model": "minecraft:block/lapis_block"
+        }
+    },
+    "athena:loader": "athena:ctm",
+    "ctm_textures": {
+        "particle": "unity:block/ctm/lapis_block/particle",
+        "empty": "unity:block/ctm/lapis_block/empty",
+        "vertical": "unity:block/ctm/lapis_block/vertical",
+        "horizontal": "unity:block/ctm/lapis_block/horizontal",
+        "center": "unity:block/ctm/lapis_block/center"
+    }
+}
