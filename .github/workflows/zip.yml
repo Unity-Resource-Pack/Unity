@@ -46,3 +46,9 @@ jobs:
       with:
         name: unity-extras-${{ steps.extract_branch.outputs.branch }}-${{ steps.extract_ish.outputs.ish }}.${{ github.run_id }}
         path: addons/extras/
+
+    - name: Upload the dark add-on
+      uses: actions/upload-artifact@v4
+      with:
+        name: unity-dark-${{ steps.extract_branch.outputs.branch }}-${{ steps.extract_ish.outputs.ish }}.${{ github.run_id }}
+        path: addons/dark/
