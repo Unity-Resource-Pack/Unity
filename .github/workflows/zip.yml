@@ -29,20 +29,20 @@ jobs:
           pack.mcmeta
           pack.png
 
-    - name: Upload the Fusion add-on
+    - name: Upload the connected add-on
+      uses: actions/upload-artifact@v4
+      with:
+        name: unity-connected-${{ steps.extract_branch.outputs.branch }}-${{ steps.extract_ish.outputs.ish }}.${{ github.run_id }}
+        path: addons/connected/
+
+    - name: Upload the fusion add-on
       uses: actions/upload-artifact@v4
       with:
         name: unity-connected-fusion-${{ steps.extract_branch.outputs.branch }}-${{ steps.extract_ish.outputs.ish }}.${{ github.run_id }}
         path: addons/fusion/
 
-    - name: Upload the Continuity add-on
+    - name: Upload the extras add-on
       uses: actions/upload-artifact@v4
       with:
-        name: unity-connected-continuity-${{ steps.extract_branch.outputs.branch }}-${{ steps.extract_ish.outputs.ish }}.${{ github.run_id }}
-        path: addons/continuity/
-
-    - name: Upload the Athena add-on
-      uses: actions/upload-artifact@v4
-      with:
-        name: unity-connected-athena-${{ steps.extract_branch.outputs.branch }}-${{ steps.extract_ish.outputs.ish }}.${{ github.run_id }}
-        path: addons/athena/
+        name: unity-extras-${{ steps.extract_branch.outputs.branch }}-${{ steps.extract_ish.outputs.ish }}.${{ github.run_id }}
+        path: addons/extras/
