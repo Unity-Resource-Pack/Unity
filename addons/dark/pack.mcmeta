@@ -1,0 +1,21 @@
+{
+    "pack": {
+        "description": "Unity: dark\n§7Dark GUI, goes above Unity",
+        "min_format": [97, 1],
+        "max_format": 104
+    },
+    "overlays": {
+        "entries": [
+            {
+                "directory": "v26_3",
+                "min_format": [97, 1],
+                "max_format": 103
+            },
+            {
+                "directory": "v26_4",
+                "min_format": 104,
+                "max_format": 104
+            }
+        ]
+    }
+}
