@@ -1,7 +1,11 @@
 {
     "pack": {
-        "description": "Unity: extras\n§7Glowing redstone, skies and more, goes above Unity",
+        "description": "Unity: extras\n§7Connected textures, glow, skies. Above Unity",
         "min_format": [97, 1],
         "max_format": 104
+    },
+    "fusion": {
+        "minimum_version": "1.3.17",
+        "overrides_folder": "fusion-overrides"
     }
 }

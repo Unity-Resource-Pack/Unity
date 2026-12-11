@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
 
     - name: Extract branch name
       shell: bash
@@ -20,7 +20,7 @@ jobs:
       id: extract_ish
 
     - name: Upload a Build Artifact
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v7
       with:
         name: unity-base-${{ steps.extract_branch.outputs.branch }}-${{ steps.extract_ish.outputs.ish }}.${{ github.run_id }}
         path: |
@@ -29,26 +29,14 @@ jobs:
           pack.mcmeta
           pack.png
 
-    - name: Upload the connected add-on
-      uses: actions/upload-artifact@v4
-      with:
-        name: unity-connected-${{ steps.extract_branch.outputs.branch }}-${{ steps.extract_ish.outputs.ish }}.${{ github.run_id }}
-        path: addons/connected/
-
-    - name: Upload the fusion add-on
-      uses: actions/upload-artifact@v4
-      with:
-        name: unity-connected-fusion-${{ steps.extract_branch.outputs.branch }}-${{ steps.extract_ish.outputs.ish }}.${{ github.run_id }}
-        path: addons/fusion/
-
     - name: Upload the extras add-on
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v7
       with:
         name: unity-extras-${{ steps.extract_branch.outputs.branch }}-${{ steps.extract_ish.outputs.ish }}.${{ github.run_id }}
         path: addons/extras/
 
     - name: Upload the dark add-on
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v7
       with:
         name: unity-dark-${{ steps.extract_branch.outputs.branch }}-${{ steps.extract_ish.outputs.ish }}.${{ github.run_id }}
         path: addons/dark/
