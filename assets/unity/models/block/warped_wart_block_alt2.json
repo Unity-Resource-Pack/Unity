@@ -2,6 +2,5 @@
   "parent": "block/cube_all",
   "textures": {
       "all": "unity:block/warped_wart_block_alt2"
-    }
   }
 }
