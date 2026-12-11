@@ -2,7 +2,7 @@
 	"credit": "Model by CyanideX",
 	"ambientocclusion": false,
 	"textures": {
-		"soul_torch": "block/torch_model",
+		"soul_torch": "unity:block/torch_model",
 		"particle": "block/soul_torch"
 	},
 	"elements": [

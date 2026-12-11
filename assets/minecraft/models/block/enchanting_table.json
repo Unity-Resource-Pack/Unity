@@ -2,9 +2,9 @@
 	"credit": "Made with Blockbench",
 	"textures": {
 		"0": "block/enchanting_table_bottom",
-		"1": "block/enchanting_table_pillars",
-		"2": "block/enchanting_table_surface",
-		"3": "block/enchanting_table_center",
+		"1": "unity:block/enchanting_table_pillars",
+		"2": "unity:block/enchanting_table_surface",
+		"3": "unity:block/enchanting_table_center",
 		"particle": "block/enchanting_table_bottom"
 	},
 	"elements": [

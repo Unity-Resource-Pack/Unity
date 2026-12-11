@@ -1,7 +1,7 @@
 {
 	"ambientocclusion": false,
 	"textures": {
-		"1": "block/seagrass_roots",
+		"1": "unity:block/seagrass_roots",
 		"particle": "block/seagrass",
 		"cross": "block/seagrass"
 	},

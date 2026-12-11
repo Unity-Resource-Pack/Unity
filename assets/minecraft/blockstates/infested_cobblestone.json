@@ -1,7 +1,7 @@
 {
   "variants": {
 	"": [
-            { "model": "block/infested_cobblestone"}
+            { "model": "unity:block/infested_cobblestone"}
         ]
     }
 }

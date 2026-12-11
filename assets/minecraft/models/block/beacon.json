@@ -2,7 +2,7 @@
 	"credit": "Made with Blockbench",
 	"textures": {
 		"0": "block/obsidian",
-		"3": "block/beacon_glass",
+		"3": "unity:block/beacon_glass",
 		"4": "unity:block/item/nether_star",
 		"particle": "block/obsidian"
 	},

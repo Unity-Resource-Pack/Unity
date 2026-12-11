@@ -2,6 +2,6 @@
     "parent": "block/orientable_vertical",
     "textures": {
         "front": "block/dropper_front_vertical",
-        "side": "block/dropper_top"
+        "side": "unity:block/dropper_top"
     }
 }

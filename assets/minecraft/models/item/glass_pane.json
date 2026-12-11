@@ -1,6 +1,6 @@
 {
     "parent": "item/generated",
     "textures": {
-        "layer0": "item/glass_pane"
+        "layer0": "unity:item/glass_pane"
     }
 }

@@ -1,6 +1,6 @@
 {
     "parent": "item/generated",
     "textures": {
-        "layer0": "item/blue_stained_glass"
+        "layer0": "unity:item/blue_stained_glass"
     }
 }

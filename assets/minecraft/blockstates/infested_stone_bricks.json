@@ -1,5 +1,5 @@
 {
     "variants": {
-        "": { "model": "block/infested_stone_bricks" }
+        "": { "model": "unity:block/infested_stone_bricks" }
     }
 }

@@ -1,8 +1,8 @@
 {
 	"credit": "Made by CyanideX using Blockbench.",
 	"textures": {
-		"0": "item/iron_bars",
-		"particle": "item/iron_bars"
+		"0": "unity:item/iron_bars",
+		"particle": "unity:item/iron_bars"
 	},
 	"elements": [
 		{

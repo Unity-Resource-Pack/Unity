@@ -1,9 +1,9 @@
 {
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "block/end_crystal_core",
-		"1": "block/end_crystal_glass",
-		"particle": "block/end_crystal_core"
+		"0": "unity:block/end_crystal_core",
+		"1": "unity:block/end_crystal_glass",
+		"particle": "unity:block/end_crystal_core"
 	},
 	"elements": [
 		{

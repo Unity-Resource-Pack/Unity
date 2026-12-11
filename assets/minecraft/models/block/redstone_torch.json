@@ -2,7 +2,7 @@
 	"credit": "Made with Blockbench",
 	"parent": "minecraft:block/template_redstone_torch",
 	"textures": {
-		"torch": "block/redstone_torch_model"
+		"torch": "unity:block/redstone_torch_model"
 	},
 	"elements": [
 		{

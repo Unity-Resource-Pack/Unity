@@ -2,7 +2,7 @@
 	"credit": "Made with Blockbench",
 	"ambientocclusion": false,
 	"textures": {
-		"particle": "block/redstone_torch_model_off"
+		"particle": "unity:block/redstone_torch_model_off"
 	},
 	"elements": [
 		{

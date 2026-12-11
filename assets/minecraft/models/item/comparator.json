@@ -2,7 +2,7 @@
 	"credit": "Made by CyanideX using Blockbench.",
 	"ambientocclusion": false,
 	"textures": {
-		"slab": "block/stone_slab_top",
+		"slab": "unity:block/stone_slab_top",
 		"top": "block/comparator",
 		"particle": "block/comparator",
 		"unlit": "block/redstone_torch_off"

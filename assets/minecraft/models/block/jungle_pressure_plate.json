@@ -1,6 +1,6 @@
 {
     "parent": "block/pressure_plate_up",
     "textures": {
-        "texture": "block/jungle_pressure_plate"
+        "texture": "unity:block/jungle_pressure_plate"
     }
 }

@@ -2,7 +2,7 @@
 	"credit": "Model by CyanideX",
 	"parent": "block/template_torch",
 	"textures": {
-		"torch": "block/torch_model"
+		"torch": "unity:block/torch_model"
 	},
 	"elements": [
 		{

@@ -1,7 +1,7 @@
 {
     "textures": {
         "particle": "block/iron_bars",
-        "cap": "block/iron_bars_cap",
+        "cap": "unity:block/iron_bars_cap",
         "side": "block/iron_bars"
     },
     "elements": [

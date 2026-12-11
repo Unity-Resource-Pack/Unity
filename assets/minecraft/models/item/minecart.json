@@ -1,10 +1,10 @@
 {
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "block/minecart_side",
-		"1": "block/minecart_inside",
-		"2": "block/minecart_end",
-		"particle": "block/minecart_side"
+		"0": "unity:block/minecart_side",
+		"1": "unity:block/minecart_inside",
+		"2": "unity:block/minecart_end",
+		"particle": "unity:block/minecart_side"
 	},
 	"elements": [
 		{

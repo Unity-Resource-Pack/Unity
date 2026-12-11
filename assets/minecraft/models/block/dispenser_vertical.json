@@ -2,6 +2,6 @@
     "parent": "block/orientable_vertical",
     "textures": {
         "front": "block/dispenser_front_vertical",
-        "side": "block/dispenser_top"
+        "side": "unity:block/dispenser_top"
     }
 }
