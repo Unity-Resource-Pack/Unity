@@ -2,6 +2,10 @@ name: ZIP
 
 on: [push, workflow_dispatch]
 
+# Bump on each release, zips come out as Unity-<branch>-<Pack>-<version>
+env:
+  VERSION: 3.0.0
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -22,7 +26,7 @@ jobs:
     - name: Upload a Build Artifact
       uses: actions/upload-artifact@v7
       with:
-        name: unity-base-${{ steps.extract_branch.outputs.branch }}-${{ steps.extract_ish.outputs.ish }}.${{ github.run_id }}
+        name: Unity-${{ steps.extract_branch.outputs.branch }}-Base-${{ env.VERSION }}
         path: |
           assets/**
           LICENSE.md
@@ -32,11 +36,11 @@ jobs:
     - name: Upload the extras add-on
       uses: actions/upload-artifact@v7
       with:
-        name: unity-extras-${{ steps.extract_branch.outputs.branch }}-${{ steps.extract_ish.outputs.ish }}.${{ github.run_id }}
+        name: Unity-${{ steps.extract_branch.outputs.branch }}-Extras-${{ env.VERSION }}
         path: addons/extras/
 
     - name: Upload the dark add-on
       uses: actions/upload-artifact@v7
       with:
-        name: unity-dark-${{ steps.extract_branch.outputs.branch }}-${{ steps.extract_ish.outputs.ish }}.${{ github.run_id }}
+        name: Unity-${{ steps.extract_branch.outputs.branch }}-Dark-${{ env.VERSION }}
         path: addons/dark/
