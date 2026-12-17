@@ -2,9 +2,7 @@
 
 Updates
 ------
-We're back... kinda. I'm going to try to slowly update the pack for 1.18 but it may be at a snails pace without my usual helpers.
-
-For older, deprecated versions look in the branch section.
+Unity is on Minecraft 26.3 and 26.4 now. Older versions live in the branch section.
 
 ![img](https://i.imgur.com/sxCLSxx.png)
 
@@ -15,11 +13,15 @@ I hope this may be of use to those of you interested in texturing for Unity; I'v
 
 Installation
 ------
-Click the button below to see a list of available artifacts (builds) for Unity. Simply pick one of the artifacts listed and then click the blue download link (_eg: unity-1.16-27dadd4.171018552_) to begin the download. All downloads are working resource packs and can straight into your `.minecraft/resourcepacks` folder.
+Click the button below to see the builds. Pick the latest one and download the artifacts you want, then drop them into your `.minecraft/resourcepacks` folder.
 
-[![ZIP](https://github.com/CyanideX/Unity/workflows/ZIP/badge.svg?branch=1.16&event=push)](https://github.com/CyanideX/Unity/actions?query=workflow%3AZIP)
+[![ZIP](https://github.com/CyanideX/Unity/workflows/ZIP/badge.svg?branch=26.4&event=push)](https://github.com/CyanideX/Unity/actions?query=workflow%3AZIP)
 
-**Alternative method:** click the green _Code_ button on the top right and then click _Download ZIP_. Once you've finished downloading, un-zip the file to your `.minecraft/resourcepacks` folder.
+- **unity-base** is the pack itself.
+- **unity-extras** adds connected textures (glass, bookshelves, iron, lapis and more) for Continuity, OptiFine, Athena or Fusion, glowing redstone ore and observers, and skies, lightmaps and Better Grass for mods that read OptiFine's format.
+- **unity-dark** is a dark GUI.
+
+Add-ons go above Unity in the resource pack list.
 
 Contact
 ------

@@ -1,0 +1,2033 @@
+{
+ "animation_fixes": [
+  "minecraft:block/kelp_plant.png kept frame 0 as a still",
+  "minecraft:block/kelp_top.png.mcmeta had no texture",
+  "minecraft:item/netherite_ingot.png kept frame 0 as a still"
+ ],
+ "atlas_fixes": [
+  "minecraft:block/beacon now uses unity:block/item/nether_star"
+ ],
+ "blockstate_renames": {
+  "grass": "short_grass"
+ },
+ "cut": [
+  {
+   "from": [
+    "map/map_icons.png"
+   ],
+   "target": "map/decorations/black_banner.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "map/map_icons.png"
+   ],
+   "target": "map/decorations/blue_banner.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "map/map_icons.png"
+   ],
+   "target": "map/decorations/blue_marker.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "map/map_icons.png"
+   ],
+   "target": "map/decorations/brown_banner.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "map/map_icons.png"
+   ],
+   "target": "map/decorations/cyan_banner.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "map/map_icons.png"
+   ],
+   "target": "map/decorations/frame.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "map/map_icons.png"
+   ],
+   "target": "map/decorations/gray_banner.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "map/map_icons.png"
+   ],
+   "target": "map/decorations/green_banner.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "map/map_icons.png"
+   ],
+   "target": "map/decorations/light_blue_banner.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "map/map_icons.png"
+   ],
+   "target": "map/decorations/light_gray_banner.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "map/map_icons.png"
+   ],
+   "target": "map/decorations/lime_banner.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "map/map_icons.png"
+   ],
+   "target": "map/decorations/magenta_banner.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "map/map_icons.png"
+   ],
+   "target": "map/decorations/orange_banner.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "map/map_icons.png"
+   ],
+   "target": "map/decorations/pink_banner.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "map/map_icons.png"
+   ],
+   "target": "map/decorations/player.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "map/map_icons.png"
+   ],
+   "target": "map/decorations/player_off_limits.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "map/map_icons.png"
+   ],
+   "target": "map/decorations/player_off_map.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "map/map_icons.png"
+   ],
+   "target": "map/decorations/purple_banner.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "map/map_icons.png"
+   ],
+   "target": "map/decorations/red_banner.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "map/map_icons.png"
+   ],
+   "target": "map/decorations/red_marker.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "map/map_icons.png"
+   ],
+   "target": "map/decorations/red_x.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "map/map_icons.png"
+   ],
+   "target": "map/decorations/target_point.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "map/map_icons.png"
+   ],
+   "target": "map/decorations/target_x.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "map/map_icons.png"
+   ],
+   "target": "map/decorations/white_banner.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "map/map_icons.png"
+   ],
+   "target": "map/decorations/yellow_banner.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/signs/acacia.png"
+   ],
+   "target": "block/acacia_sign.png",
+   "vanilla_fill": 0.091
+  },
+  {
+   "from": [
+    "entity/bed/black.png"
+   ],
+   "target": "block/bed_down.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/signs/birch.png"
+   ],
+   "target": "block/birch_sign.png",
+   "vanilla_fill": 0.108
+  },
+  {
+   "from": [
+    "entity/bed/black.png"
+   ],
+   "target": "block/black_bed_foot_east.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/black.png"
+   ],
+   "target": "block/black_bed_foot_south.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/black.png"
+   ],
+   "target": "block/black_bed_foot_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/black.png"
+   ],
+   "target": "block/black_bed_foot_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/black.png"
+   ],
+   "target": "block/black_bed_head_east.png",
+   "vanilla_fill": 0.049
+  },
+  {
+   "from": [
+    "entity/bed/black.png"
+   ],
+   "target": "block/black_bed_head_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/black.png"
+   ],
+   "target": "block/black_bed_head_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/blue.png"
+   ],
+   "target": "block/blue_bed_foot_east.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/blue.png"
+   ],
+   "target": "block/blue_bed_foot_south.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/blue.png"
+   ],
+   "target": "block/blue_bed_foot_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/blue.png"
+   ],
+   "target": "block/blue_bed_foot_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/blue.png"
+   ],
+   "target": "block/blue_bed_head_east.png",
+   "vanilla_fill": 0.049
+  },
+  {
+   "from": [
+    "entity/bed/blue.png"
+   ],
+   "target": "block/blue_bed_head_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/blue.png"
+   ],
+   "target": "block/blue_bed_head_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/brown.png"
+   ],
+   "target": "block/brown_bed_foot_east.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/brown.png"
+   ],
+   "target": "block/brown_bed_foot_south.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/brown.png"
+   ],
+   "target": "block/brown_bed_foot_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/brown.png"
+   ],
+   "target": "block/brown_bed_foot_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/brown.png"
+   ],
+   "target": "block/brown_bed_head_east.png",
+   "vanilla_fill": 0.049
+  },
+  {
+   "from": [
+    "entity/bed/brown.png"
+   ],
+   "target": "block/brown_bed_head_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/brown.png"
+   ],
+   "target": "block/brown_bed_head_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/cyan.png"
+   ],
+   "target": "block/cyan_bed_foot_east.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/cyan.png"
+   ],
+   "target": "block/cyan_bed_foot_south.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/cyan.png"
+   ],
+   "target": "block/cyan_bed_foot_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/cyan.png"
+   ],
+   "target": "block/cyan_bed_foot_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/cyan.png"
+   ],
+   "target": "block/cyan_bed_head_east.png",
+   "vanilla_fill": 0.049
+  },
+  {
+   "from": [
+    "entity/bed/cyan.png"
+   ],
+   "target": "block/cyan_bed_head_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/cyan.png"
+   ],
+   "target": "block/cyan_bed_head_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/signs/dark_oak.png"
+   ],
+   "target": "block/dark_oak_sign.png",
+   "vanilla_fill": 0.108
+  },
+  {
+   "from": [
+    "entity/ghast/ghast.png"
+   ],
+   "target": "block/dried_ghast_hydration_3_top.png",
+   "vanilla_fill": 0.098
+  },
+  {
+   "from": [
+    "entity/bed/gray.png"
+   ],
+   "target": "block/gray_bed_foot_east.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/gray.png"
+   ],
+   "target": "block/gray_bed_foot_south.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/gray.png"
+   ],
+   "target": "block/gray_bed_foot_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/gray.png"
+   ],
+   "target": "block/gray_bed_foot_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/gray.png"
+   ],
+   "target": "block/gray_bed_head_east.png",
+   "vanilla_fill": 0.049
+  },
+  {
+   "from": [
+    "entity/bed/gray.png"
+   ],
+   "target": "block/gray_bed_head_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/gray.png"
+   ],
+   "target": "block/gray_bed_head_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/green.png"
+   ],
+   "target": "block/green_bed_foot_east.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/green.png"
+   ],
+   "target": "block/green_bed_foot_south.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/green.png"
+   ],
+   "target": "block/green_bed_foot_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/green.png"
+   ],
+   "target": "block/green_bed_foot_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/green.png"
+   ],
+   "target": "block/green_bed_head_east.png",
+   "vanilla_fill": 0.049
+  },
+  {
+   "from": [
+    "entity/bed/green.png"
+   ],
+   "target": "block/green_bed_head_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/green.png"
+   ],
+   "target": "block/green_bed_head_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/signs/jungle.png"
+   ],
+   "target": "block/jungle_sign.png",
+   "vanilla_fill": 0.081
+  },
+  {
+   "from": [
+    "entity/bed/light_blue.png"
+   ],
+   "target": "block/light_blue_bed_foot_east.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/light_blue.png"
+   ],
+   "target": "block/light_blue_bed_foot_south.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/light_blue.png"
+   ],
+   "target": "block/light_blue_bed_foot_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/light_blue.png"
+   ],
+   "target": "block/light_blue_bed_foot_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/light_blue.png"
+   ],
+   "target": "block/light_blue_bed_head_east.png",
+   "vanilla_fill": 0.049
+  },
+  {
+   "from": [
+    "entity/bed/light_blue.png"
+   ],
+   "target": "block/light_blue_bed_head_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/light_blue.png"
+   ],
+   "target": "block/light_blue_bed_head_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/light_gray.png"
+   ],
+   "target": "block/light_gray_bed_foot_east.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/light_gray.png"
+   ],
+   "target": "block/light_gray_bed_foot_south.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/light_gray.png"
+   ],
+   "target": "block/light_gray_bed_foot_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/light_gray.png"
+   ],
+   "target": "block/light_gray_bed_foot_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/light_gray.png"
+   ],
+   "target": "block/light_gray_bed_head_east.png",
+   "vanilla_fill": 0.049
+  },
+  {
+   "from": [
+    "entity/bed/light_gray.png"
+   ],
+   "target": "block/light_gray_bed_head_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/light_gray.png"
+   ],
+   "target": "block/light_gray_bed_head_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/lime.png"
+   ],
+   "target": "block/lime_bed_foot_east.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/lime.png"
+   ],
+   "target": "block/lime_bed_foot_south.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/lime.png"
+   ],
+   "target": "block/lime_bed_foot_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/lime.png"
+   ],
+   "target": "block/lime_bed_foot_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/lime.png"
+   ],
+   "target": "block/lime_bed_head_east.png",
+   "vanilla_fill": 0.049
+  },
+  {
+   "from": [
+    "entity/bed/lime.png"
+   ],
+   "target": "block/lime_bed_head_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/lime.png"
+   ],
+   "target": "block/lime_bed_head_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/magenta.png"
+   ],
+   "target": "block/magenta_bed_foot_east.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/magenta.png"
+   ],
+   "target": "block/magenta_bed_foot_south.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/magenta.png"
+   ],
+   "target": "block/magenta_bed_foot_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/magenta.png"
+   ],
+   "target": "block/magenta_bed_foot_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/magenta.png"
+   ],
+   "target": "block/magenta_bed_head_east.png",
+   "vanilla_fill": 0.049
+  },
+  {
+   "from": [
+    "entity/bed/magenta.png"
+   ],
+   "target": "block/magenta_bed_head_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/magenta.png"
+   ],
+   "target": "block/magenta_bed_head_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/signs/mangrove.png"
+   ],
+   "target": "block/mangrove_sign.png",
+   "vanilla_fill": 0.123
+  },
+  {
+   "from": [
+    "entity/signs/oak.png"
+   ],
+   "target": "block/oak_sign.png",
+   "vanilla_fill": 0.108
+  },
+  {
+   "from": [
+    "entity/bed/orange.png"
+   ],
+   "target": "block/orange_bed_foot_east.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/orange.png"
+   ],
+   "target": "block/orange_bed_foot_south.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/orange.png"
+   ],
+   "target": "block/orange_bed_foot_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/orange.png"
+   ],
+   "target": "block/orange_bed_foot_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/orange.png"
+   ],
+   "target": "block/orange_bed_head_east.png",
+   "vanilla_fill": 0.049
+  },
+  {
+   "from": [
+    "entity/bed/orange.png"
+   ],
+   "target": "block/orange_bed_head_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/orange.png"
+   ],
+   "target": "block/orange_bed_head_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/pink.png"
+   ],
+   "target": "block/pink_bed_foot_east.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/pink.png"
+   ],
+   "target": "block/pink_bed_foot_south.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/pink.png"
+   ],
+   "target": "block/pink_bed_foot_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/pink.png"
+   ],
+   "target": "block/pink_bed_foot_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/pink.png"
+   ],
+   "target": "block/pink_bed_head_east.png",
+   "vanilla_fill": 0.049
+  },
+  {
+   "from": [
+    "entity/bed/pink.png"
+   ],
+   "target": "block/pink_bed_head_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/pink.png"
+   ],
+   "target": "block/pink_bed_head_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/purple.png"
+   ],
+   "target": "block/purple_bed_foot_east.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/purple.png"
+   ],
+   "target": "block/purple_bed_foot_south.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/purple.png"
+   ],
+   "target": "block/purple_bed_foot_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/purple.png"
+   ],
+   "target": "block/purple_bed_foot_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/purple.png"
+   ],
+   "target": "block/purple_bed_head_east.png",
+   "vanilla_fill": 0.049
+  },
+  {
+   "from": [
+    "entity/bed/purple.png"
+   ],
+   "target": "block/purple_bed_head_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/purple.png"
+   ],
+   "target": "block/purple_bed_head_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/red.png"
+   ],
+   "target": "block/red_bed_foot_east.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/red.png"
+   ],
+   "target": "block/red_bed_foot_south.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/red.png"
+   ],
+   "target": "block/red_bed_foot_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/red.png"
+   ],
+   "target": "block/red_bed_foot_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/red.png"
+   ],
+   "target": "block/red_bed_head_east.png",
+   "vanilla_fill": 0.049
+  },
+  {
+   "from": [
+    "entity/bed/red.png"
+   ],
+   "target": "block/red_bed_head_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/red.png"
+   ],
+   "target": "block/red_bed_head_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/signs/spruce.png"
+   ],
+   "target": "block/spruce_sign.png",
+   "vanilla_fill": 0.108
+  },
+  {
+   "from": [
+    "entity/bed/white.png"
+   ],
+   "target": "block/white_bed_foot_east.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/white.png"
+   ],
+   "target": "block/white_bed_foot_south.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/white.png"
+   ],
+   "target": "block/white_bed_foot_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/white.png"
+   ],
+   "target": "block/white_bed_foot_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/white.png"
+   ],
+   "target": "block/white_bed_head_east.png",
+   "vanilla_fill": 0.049
+  },
+  {
+   "from": [
+    "entity/bed/white.png"
+   ],
+   "target": "block/white_bed_head_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/white.png"
+   ],
+   "target": "block/white_bed_head_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/yellow.png"
+   ],
+   "target": "block/yellow_bed_foot_east.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/yellow.png"
+   ],
+   "target": "block/yellow_bed_foot_south.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/yellow.png"
+   ],
+   "target": "block/yellow_bed_foot_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/yellow.png"
+   ],
+   "target": "block/yellow_bed_foot_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/bed/yellow.png"
+   ],
+   "target": "block/yellow_bed_head_east.png",
+   "vanilla_fill": 0.049
+  },
+  {
+   "from": [
+    "entity/bed/yellow.png"
+   ],
+   "target": "block/yellow_bed_head_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/bed/yellow.png"
+   ],
+   "target": "block/yellow_bed_head_west.png",
+   "vanilla_fill": 0.22
+  },
+  {
+   "from": [
+    "entity/armorstand/wood.png"
+   ],
+   "target": "entity/armorstand/armorstand.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/banner_base.png"
+   ],
+   "target": "entity/banner/banner_base.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/blaze.png"
+   ],
+   "target": "entity/blaze/blaze.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/cat/all_black.png"
+   ],
+   "target": "entity/cat/cat_all_black.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/cat/black.png"
+   ],
+   "target": "entity/cat/cat_black.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/cat/british_shorthair.png"
+   ],
+   "target": "entity/cat/cat_british_shorthair.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/cat/calico.png"
+   ],
+   "target": "entity/cat/cat_calico.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/cat/jellie.png"
+   ],
+   "target": "entity/cat/cat_jellie.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/cat/persian.png"
+   ],
+   "target": "entity/cat/cat_persian.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/cat/ragdoll.png"
+   ],
+   "target": "entity/cat/cat_ragdoll.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/cat/red.png"
+   ],
+   "target": "entity/cat/cat_red.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/cat/siamese.png"
+   ],
+   "target": "entity/cat/cat_siamese.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/cat/tabby.png"
+   ],
+   "target": "entity/cat/cat_tabby.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/cat/white.png"
+   ],
+   "target": "entity/cat/cat_white.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/cow/brown_mooshroom.png",
+    "entity/cow/cow.png"
+   ],
+   "target": "entity/cow/cow_temperate.png",
+   "vanilla_fill": 0.015
+  },
+  {
+   "from": [
+    "entity/cow/brown_mooshroom.png"
+   ],
+   "target": "entity/cow/mooshroom_brown.png",
+   "vanilla_fill": 0.009
+  },
+  {
+   "from": [
+    "entity/cow/red_mooshroom.png"
+   ],
+   "target": "entity/cow/mooshroom_red.png",
+   "vanilla_fill": 0.037
+  },
+  {
+   "from": [
+    "entity/dolphin.png"
+   ],
+   "target": "entity/dolphin/dolphin.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/dolphin.png"
+   ],
+   "target": "entity/dolphin/dolphin_baby.png",
+   "vanilla_fill": 0.179
+  },
+  {
+   "from": [
+    "entity/endermite.png"
+   ],
+   "target": "entity/endermite/endermite.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/horse/armor/horse_armor_diamond.png"
+   ],
+   "target": "entity/equipment/horse_body/diamond.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/horse/armor/horse_armor_gold.png"
+   ],
+   "target": "entity/equipment/horse_body/gold.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/horse/armor/horse_armor_iron.png"
+   ],
+   "target": "entity/equipment/horse_body/iron.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/horse/armor/horse_armor_leather.png"
+   ],
+   "target": "entity/equipment/horse_body/leather_overlay.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "models/armor/turtle_layer_1.png"
+   ],
+   "target": "entity/equipment/humanoid/turtle_scute.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "models/armor/turtle_layer_1.png"
+   ],
+   "target": "entity/equipment/humanoid_baby/turtle_scute.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/llama/decor/black.png"
+   ],
+   "target": "entity/equipment/llama_body/black.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/llama/decor/brown.png"
+   ],
+   "target": "entity/equipment/llama_body/brown.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/llama/decor/cyan.png"
+   ],
+   "target": "entity/equipment/llama_body/cyan.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/llama/decor/gray.png"
+   ],
+   "target": "entity/equipment/llama_body/gray.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/llama/decor/green.png"
+   ],
+   "target": "entity/equipment/llama_body/green.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/llama/decor/light_blue.png"
+   ],
+   "target": "entity/equipment/llama_body/light_blue.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/llama/decor/light_gray.png"
+   ],
+   "target": "entity/equipment/llama_body/light_gray.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/llama/decor/lime.png"
+   ],
+   "target": "entity/equipment/llama_body/lime.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/llama/decor/magenta.png"
+   ],
+   "target": "entity/equipment/llama_body/magenta.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/llama/decor/orange.png"
+   ],
+   "target": "entity/equipment/llama_body/orange.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/llama/decor/pink.png"
+   ],
+   "target": "entity/equipment/llama_body/pink.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/llama/decor/purple.png"
+   ],
+   "target": "entity/equipment/llama_body/purple.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/llama/decor/red.png"
+   ],
+   "target": "entity/equipment/llama_body/red.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/llama/decor/white.png"
+   ],
+   "target": "entity/equipment/llama_body/white.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/llama/decor/yellow.png"
+   ],
+   "target": "entity/equipment/llama_body/yellow.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/pig/pig_saddle.png"
+   ],
+   "target": "entity/equipment/pig_saddle/saddle.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/experience_orb.png"
+   ],
+   "target": "entity/experience/experience_orb.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/fox/snow_fox.png"
+   ],
+   "target": "entity/fox/fox_snow.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/fox/snow_fox_sleep.png"
+   ],
+   "target": "entity/fox/fox_snow_sleep.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/ghast/ghast.png"
+   ],
+   "target": "entity/ghast/ghast.png",
+   "vanilla_fill": 0.051
+  },
+  {
+   "from": [
+    "entity/ghast/ghast.png",
+    "entity/ghast/ghast_shooting.png"
+   ],
+   "target": "entity/ghast/ghast_shooting.png",
+   "vanilla_fill": 0.069
+  },
+  {
+   "from": [
+    "entity/ghast/ghast.png"
+   ],
+   "target": "entity/ghast/happy_ghast.png",
+   "vanilla_fill": 0.064
+  },
+  {
+   "from": [
+    "entity/guardian.png"
+   ],
+   "target": "entity/guardian/guardian.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/guardian_beam.png"
+   ],
+   "target": "entity/guardian/guardian_beam.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/guardian_elder.png"
+   ],
+   "target": "entity/guardian/guardian_elder.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/lead_knot.png"
+   ],
+   "target": "entity/lead_knot/lead_knot.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/llama/brown.png"
+   ],
+   "target": "entity/llama/llama_brown.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/llama/white.png"
+   ],
+   "target": "entity/llama/llama_white.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/phantom.png"
+   ],
+   "target": "entity/phantom/phantom.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/pig/pig.png"
+   ],
+   "target": "entity/pig/pig_temperate.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/projectiles/spectral_arrow.png"
+   ],
+   "target": "entity/projectiles/arrow_spectral.png",
+   "vanilla_fill": 0.122
+  },
+  {
+   "from": [
+    "entity/projectiles/tipped_arrow.png"
+   ],
+   "target": "entity/projectiles/arrow_tipped.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/sheep/sheep_fur.png"
+   ],
+   "target": "entity/sheep/sheep_wool.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/shield_base.png"
+   ],
+   "target": "entity/shield/shield_base.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/shield_base_nopattern.png"
+   ],
+   "target": "entity/shield/shield_base_nopattern.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/silverfish.png"
+   ],
+   "target": "entity/silverfish/silverfish.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/slime/magmacube.png"
+   ],
+   "target": "entity/slime/magmacube.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/trident.png"
+   ],
+   "target": "entity/trident/trident.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "environment/moon_phases.png"
+   ],
+   "target": "environment/celestial/moon/first_quarter.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "environment/moon_phases.png"
+   ],
+   "target": "environment/celestial/moon/full_moon.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "environment/moon_phases.png"
+   ],
+   "target": "environment/celestial/moon/new_moon.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "environment/moon_phases.png"
+   ],
+   "target": "environment/celestial/moon/third_quarter.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "environment/moon_phases.png"
+   ],
+   "target": "environment/celestial/moon/waning_crescent.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "environment/moon_phases.png"
+   ],
+   "target": "environment/celestial/moon/waning_gibbous.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "environment/moon_phases.png"
+   ],
+   "target": "environment/celestial/moon/waxing_crescent.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "environment/moon_phases.png"
+   ],
+   "target": "environment/celestial/moon/waxing_gibbous.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/demo_background.png"
+   ],
+   "target": "gui/container/nautilus.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "entity/signs/acacia.png"
+   ],
+   "target": "gui/signs/acacia.png",
+   "vanilla_fill": 0.089
+  },
+  {
+   "from": [
+    "entity/signs/birch.png"
+   ],
+   "target": "gui/signs/birch.png",
+   "vanilla_fill": 0.089
+  },
+  {
+   "from": [
+    "entity/signs/dark_oak.png"
+   ],
+   "target": "gui/signs/dark_oak.png",
+   "vanilla_fill": 0.089
+  },
+  {
+   "from": [
+    "entity/signs/jungle.png"
+   ],
+   "target": "gui/signs/jungle.png",
+   "vanilla_fill": 0.089
+  },
+  {
+   "from": [
+    "entity/signs/mangrove.png"
+   ],
+   "target": "gui/signs/mangrove.png",
+   "vanilla_fill": 0.089
+  },
+  {
+   "from": [
+    "entity/signs/oak.png"
+   ],
+   "target": "gui/signs/oak.png",
+   "vanilla_fill": 0.089
+  },
+  {
+   "from": [
+    "entity/signs/spruce.png"
+   ],
+   "target": "gui/signs/spruce.png",
+   "vanilla_fill": 0.089
+  },
+  {
+   "from": [
+    "gui/demo_background.png"
+   ],
+   "target": "gui/sprites/friends/background.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/sprites/container/inventory/effect_background_large.png"
+   ],
+   "target": "gui/sprites/friends/toast_background.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/sprites/container/inventory/effect_background_large.png"
+   ],
+   "target": "gui/sprites/toast/now_playing.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/sprites/toast/system.png"
+   ],
+   "target": "gui/sprites/toast/system.png",
+   "vanilla_fill": 0.0
+  }
+ ],
+ "cut_failed": [],
+ "dropped_vanilla_copies": [
+  "models/block/crimson_nylium.json",
+  "models/block/crimson_sign.json",
+  "models/block/grass_block.json",
+  "models/block/observer.json",
+  "models/block/smooth_stone.json",
+  "models/block/smooth_stone_slab.json",
+  "models/block/smooth_stone_slab_double.json",
+  "models/block/smooth_stone_slab_top.json",
+  "models/block/soul_campfire.json",
+  "models/block/soul_fire_floor0.json",
+  "models/block/soul_fire_floor1.json",
+  "models/block/soul_fire_side0.json",
+  "models/block/soul_fire_side1.json",
+  "models/block/soul_fire_side_alt0.json",
+  "models/block/soul_fire_side_alt1.json",
+  "models/item/dispenser.json",
+  "models/item/dropper.json",
+  "models/item/nether_sprouts.json",
+  "models/item/observer.json",
+  "blockstates/crimson_button.json",
+  "blockstates/crimson_fence.json",
+  "blockstates/crimson_fence_gate.json",
+  "blockstates/crimson_planks.json",
+  "blockstates/crimson_pressure_plate.json",
+  "blockstates/crimson_sign.json",
+  "blockstates/crimson_slab.json",
+  "blockstates/crimson_stairs.json",
+  "blockstates/crimson_trapdoor.json",
+  "blockstates/crimson_wall_sign.json",
+  "blockstates/warped_button.json",
+  "blockstates/warped_fence.json",
+  "blockstates/warped_fence_gate.json",
+  "blockstates/warped_nylium.json",
+  "blockstates/warped_planks.json",
+  "blockstates/warped_pressure_plate.json",
+  "blockstates/warped_roots.json",
+  "blockstates/warped_sign.json",
+  "blockstates/warped_slab.json",
+  "blockstates/warped_stairs.json",
+  "blockstates/warped_stem.json",
+  "blockstates/warped_trapdoor.json",
+  "blockstates/warped_wall_sign.json"
+ ],
+ "flags_carried": [],
+ "followed_vanilla": [
+  "block/dragon_egg.json: ambientocclusion",
+  "block/fence_inventory.json: ambientocclusion, elements",
+  "block/wall_inventory.json: ambientocclusion",
+  "block/block.json: display.on_shelf",
+  "block/fence_inventory.json: display.on_shelf",
+  "block/iron_bars_cap.json: parent",
+  "block/iron_bars_cap_alt.json: parent",
+  "block/iron_bars_post.json: parent",
+  "block/iron_bars_post_ends.json: parent",
+  "block/iron_bars_side.json: ambientocclusion, parent",
+  "block/iron_bars_side_alt.json: ambientocclusion, parent",
+  "block/lectern.json: display.gui",
+  "block/redstone_torch.json: parent",
+  "block/redstone_torch_off.json: parent",
+  "block/template_anvil.json: display.on_shelf",
+  "block/wall_inventory.json: display.on_shelf",
+  "item/chest.json: display.firstperson_righthand, display.fixed, display.ground, display.head, display.thirdperson_righthand, parent",
+  "item/dragon_head.json: display.on_shelf",
+  "item/template_banner.json: parent",
+  "item/template_skull.json: display.on_shelf, parent"
+ ],
+ "json_moved": [
+  "models/block/oak_door_bottom -> block/oak_door_bottom_left",
+  "models/block/oak_door_bottom_hinge -> block/oak_door_bottom_right",
+  "models/block/oak_door_top -> block/oak_door_top_left",
+  "models/block/oak_door_top_hinge -> block/oak_door_top_right",
+  "models/block/spruce_door_top -> block/spruce_door_top_left",
+  "models/block/spruce_door_top_hinge -> block/spruce_door_top_right",
+  "blockstates/grass -> short_grass"
+ ],
+ "model_renames": {
+  "block/acacia_door_bottom": "block/acacia_door_bottom_left",
+  "block/acacia_door_bottom_hinge": "block/acacia_door_bottom_right",
+  "block/acacia_door_top": "block/acacia_door_top_left",
+  "block/acacia_door_top_hinge": "block/acacia_door_top_right",
+  "block/bed": "block/trapped_chest",
+  "block/bee_nest": "block/bee_nest_empty",
+  "block/beehive": "block/beehive_empty",
+  "block/birch_door_bottom": "block/birch_door_bottom_left",
+  "block/birch_door_bottom_hinge": "block/birch_door_bottom_right",
+  "block/birch_door_top": "block/birch_door_top_left",
+  "block/birch_door_top_hinge": "block/birch_door_top_right",
+  "block/crimson_door_bottom": "block/crimson_door_bottom_left",
+  "block/crimson_door_bottom_hinge": "block/crimson_door_bottom_right",
+  "block/crimson_door_top": "block/crimson_door_top_left",
+  "block/crimson_door_top_hinge": "block/crimson_door_top_right",
+  "block/dark_oak_door_bottom": "block/dark_oak_door_bottom_left",
+  "block/dark_oak_door_bottom_hinge": "block/dark_oak_door_bottom_right",
+  "block/dark_oak_door_top": "block/dark_oak_door_top_left",
+  "block/dark_oak_door_top_hinge": "block/dark_oak_door_top_right",
+  "block/door_bottom": "block/door_bottom_left",
+  "block/door_bottom_rh": "block/door_bottom_right",
+  "block/door_top": "block/door_top_left",
+  "block/door_top_rh": "block/door_top_right",
+  "block/grass": "block/short_grass",
+  "block/iron_door_bottom": "block/iron_door_bottom_left",
+  "block/iron_door_bottom_hinge": "block/iron_door_bottom_right",
+  "block/iron_door_top": "block/iron_door_top_left",
+  "block/iron_door_top_hinge": "block/iron_door_top_right",
+  "block/jungle_door_bottom": "block/jungle_door_bottom_left",
+  "block/jungle_door_bottom_hinge": "block/jungle_door_bottom_right",
+  "block/jungle_door_top": "block/jungle_door_top_left",
+  "block/jungle_door_top_hinge": "block/jungle_door_top_right",
+  "block/oak_door_bottom": "block/oak_door_bottom_left",
+  "block/oak_door_bottom_hinge": "block/oak_door_bottom_right",
+  "block/oak_door_top": "block/oak_door_top_left",
+  "block/oak_door_top_hinge": "block/oak_door_top_right",
+  "block/oak_sign": "block/trapped_chest",
+  "block/spruce_door_bottom": "block/spruce_door_bottom_left",
+  "block/spruce_door_bottom_hinge": "block/spruce_door_bottom_right",
+  "block/spruce_door_top": "block/spruce_door_top_left",
+  "block/spruce_door_top_hinge": "block/spruce_door_top_right",
+  "block/warped_door_bottom": "block/warped_door_bottom_left",
+  "block/warped_door_bottom_hinge": "block/warped_door_bottom_right",
+  "block/warped_door_top": "block/warped_door_top_left",
+  "block/warped_door_top_hinge": "block/warped_door_top_right",
+  "item/chain": "item/iron_chain",
+  "item/diamond_boots_diamond_darker_trim": "item/diamond_boots_diamond_trim",
+  "item/diamond_chestplate_diamond_darker_trim": "item/diamond_chestplate_diamond_trim",
+  "item/diamond_helmet_diamond_darker_trim": "item/diamond_helmet_diamond_trim",
+  "item/diamond_leggings_diamond_darker_trim": "item/diamond_leggings_diamond_trim",
+  "item/golden_boots_gold_darker_trim": "item/golden_boots_gold_trim",
+  "item/golden_chestplate_gold_darker_trim": "item/golden_chestplate_gold_trim",
+  "item/golden_helmet_gold_darker_trim": "item/golden_helmet_gold_trim",
+  "item/golden_leggings_gold_darker_trim": "item/golden_leggings_gold_trim",
+  "item/grass": "item/short_grass",
+  "item/iron_boots_iron_darker_trim": "item/iron_boots_iron_trim",
+  "item/iron_chestplate_iron_darker_trim": "item/iron_chestplate_iron_trim",
+  "item/iron_helmet_iron_darker_trim": "item/iron_helmet_iron_trim",
+  "item/iron_leggings_iron_darker_trim": "item/iron_leggings_iron_trim",
+  "item/netherite_boots_netherite_darker_trim": "item/netherite_boots_netherite_trim",
+  "item/netherite_chestplate_netherite_darker_trim": "item/netherite_chestplate_netherite_trim",
+  "item/netherite_helmet_netherite_darker_trim": "item/netherite_helmet_netherite_trim",
+  "item/netherite_leggings_netherite_darker_trim": "item/netherite_leggings_netherite_trim",
+  "item/scute": "item/turtle_scute"
+ },
+ "needs_art": [
+  {
+   "from": [
+    "entity/bed/black.png"
+   ],
+   "target": "block/bed_head_north.png",
+   "vanilla_fill": 0.273
+  },
+  {
+   "from": [
+    "entity/cat/all_black.png"
+   ],
+   "target": "entity/cat/cat_all_black_baby.png",
+   "vanilla_fill": 0.439
+  },
+  {
+   "from": [
+    "entity/cat/black.png",
+    "entity/cat/white.png"
+   ],
+   "target": "entity/cat/cat_black_baby.png",
+   "vanilla_fill": 0.594
+  },
+  {
+   "from": [
+    "entity/cat/british_shorthair.png"
+   ],
+   "target": "entity/cat/cat_british_shorthair_baby.png",
+   "vanilla_fill": 0.331
+  },
+  {
+   "from": [
+    "entity/cat/jellie.png",
+    "entity/cat/white.png"
+   ],
+   "target": "entity/cat/cat_jellie_baby.png",
+   "vanilla_fill": 0.599
+  },
+  {
+   "from": [
+    "entity/cat/persian.png"
+   ],
+   "target": "entity/cat/cat_persian_baby.png",
+   "vanilla_fill": 0.406
+  },
+  {
+   "from": [
+    "entity/cat/ragdoll.png"
+   ],
+   "target": "entity/cat/cat_ragdoll_baby.png",
+   "vanilla_fill": 0.53
+  },
+  {
+   "from": [
+    "entity/cat/siamese.png"
+   ],
+   "target": "entity/cat/cat_siamese_baby.png",
+   "vanilla_fill": 0.45
+  },
+  {
+   "from": [
+    "entity/cat/tabby.png"
+   ],
+   "target": "entity/cat/cat_tabby_baby.png",
+   "vanilla_fill": 0.61
+  },
+  {
+   "from": [
+    "entity/cat/white.png"
+   ],
+   "target": "entity/cat/cat_white_baby.png",
+   "vanilla_fill": 0.439
+  },
+  {
+   "from": [
+    "models/armor/chainmail_layer_1.png"
+   ],
+   "target": "entity/equipment/humanoid_baby/chainmail.png",
+   "vanilla_fill": 0.735
+  },
+  {
+   "from": [
+    "models/armor/diamond_layer_1.png"
+   ],
+   "target": "entity/equipment/humanoid_baby/diamond.png",
+   "vanilla_fill": 0.283
+  },
+  {
+   "from": [
+    "models/armor/gold_layer_1.png"
+   ],
+   "target": "entity/equipment/humanoid_baby/gold.png",
+   "vanilla_fill": 0.319
+  },
+  {
+   "from": [
+    "models/armor/iron_layer_1.png"
+   ],
+   "target": "entity/equipment/humanoid_baby/iron.png",
+   "vanilla_fill": 0.407
+  },
+  {
+   "from": [
+    "models/armor/leather_layer_1.png"
+   ],
+   "target": "entity/equipment/humanoid_baby/leather.png",
+   "vanilla_fill": 0.312
+  },
+  {
+   "from": [
+    "models/armor/leather_layer_1_overlay.png"
+   ],
+   "target": "entity/equipment/humanoid_baby/leather_overlay.png",
+   "vanilla_fill": 0.323
+  },
+  {
+   "from": [
+    "entity/ghast/ghast.png"
+   ],
+   "target": "entity/ghast/happy_ghast_baby.png",
+   "vanilla_fill": 0.485
+  },
+  {
+   "from": [
+    "entity/llama/creamy.png"
+   ],
+   "target": "entity/llama/llama_creamy_baby.png",
+   "vanilla_fill": 0.505
+  },
+  {
+   "from": [
+    "entity/panda/aggressive_panda.png"
+   ],
+   "target": "entity/panda/aggressive_panda_baby.png",
+   "vanilla_fill": 0.566
+  },
+  {
+   "from": [
+    "entity/panda/lazy_panda.png"
+   ],
+   "target": "entity/panda/lazy_panda_baby.png",
+   "vanilla_fill": 0.563
+  },
+  {
+   "from": [
+    "entity/panda/aggressive_panda.png"
+   ],
+   "target": "entity/panda/panda_baby.png",
+   "vanilla_fill": 0.566
+  },
+  {
+   "from": [
+    "entity/panda/playful_panda.png"
+   ],
+   "target": "entity/panda/playful_panda_baby.png",
+   "vanilla_fill": 0.566
+  },
+  {
+   "from": [
+    "entity/panda/weak_panda.png"
+   ],
+   "target": "entity/panda/weak_panda_baby.png",
+   "vanilla_fill": 0.566
+  },
+  {
+   "from": [
+    "entity/panda/worried_panda.png"
+   ],
+   "target": "entity/panda/worried_panda_baby.png",
+   "vanilla_fill": 0.566
+  }
+ ],
+ "retired_unused": [
+  "1.21: entity/alex.png",
+  "1.21: entity/steve.png",
+  "1.21: font/unicode_page_fe.png",
+  "1.21: gui/accessibility.png",
+  "1.21: gui/checkbox.png",
+  "1.21: gui/icons.png",
+  "1.21: gui/options_background.png",
+  "1.21: gui/recipe_button.png",
+  "1.21: gui/resource_packs.png",
+  "1.21: gui/server_selection.png",
+  "1.21: gui/widgets.png",
+  "1.21: gui/world_selection.png",
+  "1.21: gui/advancements/widgets.png",
+  "26.4: entity/trident_riptide.png",
+  "26.4: item/empty_armor_slot_shield.png",
+  "26.4: item/filled_map_markings.png",
+  "26.4: item/spawn_egg.png",
+  "26.4: item/spawn_egg_overlay.png",
+  "26.4: gui/sprites/container/bundle/background.png",
+  "26.4: gui/sprites/container/bundle/blocked_slot.png",
+  "26.4: gui/sprites/container/bundle/slot.png",
+  "26.4: gui/sprites/container/horse/armor_slot.png",
+  "26.4: gui/sprites/container/horse/llama_armor_slot.png",
+  "26.4: gui/sprites/container/horse/saddle_slot.png",
+  "26.4: gui/sprites/container/loom/banner_slot.png",
+  "26.4: gui/sprites/container/loom/dye_slot.png",
+  "26.4: gui/sprites/container/loom/pattern_slot.png",
+  "26.4: entity/rabbit/black.png",
+  "26.4: entity/rabbit/brown.png",
+  "26.4: entity/rabbit/caerbannog.png",
+  "26.4: entity/rabbit/gold.png",
+  "26.4: entity/rabbit/salt.png",
+  "26.4: entity/rabbit/toast.png",
+  "26.4: entity/rabbit/white.png",
+  "26.4: entity/rabbit/white_splotched.png"
+ ],
+ "texture_renames": {
+  "block/chain": "block/iron_chain",
+  "block/grass": "block/short_grass",
+  "block/purpur_pillar": "block/purpur_pillar_side",
+  "block/quartz_pillar": "block/quartz_pillar_side",
+  "entity/bat": "entity/bat/bat",
+  "entity/beacon_beam": "entity/beacon/beacon_beam",
+  "entity/chicken": "entity/chicken/chicken_temperate",
+  "entity/elytra": "entity/equipment/wings/elytra",
+  "entity/enchanting_table_book": "entity/enchantment/enchanting_table_book",
+  "entity/end_gateway_beam": "entity/end_portal/end_gateway_beam",
+  "entity/end_portal": "entity/end_portal/end_portal",
+  "entity/fishing_hook": "entity/fishing/fishing_hook",
+  "entity/llama/creamy": "entity/llama/llama_creamy",
+  "entity/llama/decor/blue": "entity/equipment/llama_body/blue",
+  "entity/llama/decor/trader_llama": "entity/equipment/llama_body/trader_llama",
+  "entity/llama/gray": "entity/llama/llama_gray",
+  "entity/llama/spit": "entity/llama/llama_spit",
+  "entity/minecart": "entity/minecart/minecart",
+  "entity/panda/aggressive_panda": "entity/panda/panda_aggressive",
+  "entity/panda/brown_panda": "entity/panda/panda_brown",
+  "entity/panda/lazy_panda": "entity/panda/panda_lazy",
+  "entity/panda/playful_panda": "entity/panda/panda_playful",
+  "entity/panda/weak_panda": "entity/panda/panda_weak",
+  "entity/panda/worried_panda": "entity/panda/panda_worried",
+  "entity/phantom_eyes": "entity/phantom/phantom_eyes",
+  "entity/snow_golem": "entity/snow_golem/snow_golem",
+  "entity/spider_eyes": "entity/spider/spider_eyes",
+  "entity/turtle/big_sea_turtle": "entity/turtle/turtle",
+  "entity/wandering_trader": "entity/wandering_trader/wandering_trader",
+  "entity/witch": "entity/witch/witch",
+  "environment/sun": "environment/celestial/sun",
+  "gui/sprites/container/inventory/effect_background_small": "gui/sprites/container/inventory/effect_background",
+  "gui/sprites/toast/social_interactions": "gui/sprites/pause_menu/feedback",
+  "item/chain": "item/iron_chain",
+  "item/empty_armor_slot_boots": "gui/sprites/container/slot/boots",
+  "item/empty_armor_slot_chestplate": "gui/sprites/container/slot/chestplate",
+  "item/empty_armor_slot_helmet": "gui/sprites/container/slot/helmet",
+  "item/empty_armor_slot_leggings": "gui/sprites/container/slot/leggings",
+  "item/scute": "item/turtle_scute",
+  "misc/enchanted_item_glint": "misc/enchanted_glint_item",
+  "models/armor/chainmail_layer_1": "entity/equipment/humanoid/chainmail",
+  "models/armor/chainmail_layer_2": "entity/equipment/humanoid_leggings/chainmail",
+  "models/armor/diamond_layer_1": "entity/equipment/humanoid/diamond",
+  "models/armor/diamond_layer_2": "entity/equipment/humanoid_leggings/diamond",
+  "models/armor/gold_layer_1": "entity/equipment/humanoid/gold",
+  "models/armor/gold_layer_2": "entity/equipment/humanoid_leggings/gold",
+  "models/armor/iron_layer_1": "entity/equipment/humanoid/iron",
+  "models/armor/iron_layer_2": "entity/equipment/humanoid_leggings/iron",
+  "models/armor/leather_layer_1": "entity/equipment/humanoid/leather",
+  "models/armor/leather_layer_1_overlay": "entity/equipment/humanoid/leather_overlay",
+  "models/armor/leather_layer_2": "entity/equipment/humanoid_leggings/leather",
+  "models/armor/leather_layer_2_overlay": "entity/equipment/humanoid_leggings/leather_overlay"
+ }
+}

@@ -43,3 +43,8 @@ $RECYCLE.BIN/
 ### Linux ###
 # Ubuntu temp save files
 *~
+
+### Tools ###
+tools/.cache/
+__pycache__/
+_drafts/

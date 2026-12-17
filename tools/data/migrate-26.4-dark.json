@@ -1,0 +1,1372 @@
+{
+ "animation_fixes": [],
+ "atlas_fixes": [],
+ "blockstate_renames": {},
+ "cut": [
+  {
+   "from": [
+    "gui/container/legacy_smithing.png"
+   ],
+   "target": "gui/container/crafter.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/legacy_smithing.png"
+   ],
+   "target": "gui/container/villager.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/widgets.png"
+   ],
+   "target": "gui/sprites/advancements/box_obtained.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/widgets.png"
+   ],
+   "target": "gui/sprites/advancements/box_unobtained.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/widgets.png"
+   ],
+   "target": "gui/sprites/advancements/challenge_frame_obtained.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/widgets.png"
+   ],
+   "target": "gui/sprites/advancements/challenge_frame_unobtained.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/widgets.png"
+   ],
+   "target": "gui/sprites/advancements/goal_frame_obtained.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/widgets.png"
+   ],
+   "target": "gui/sprites/advancements/goal_frame_unobtained.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png"
+   ],
+   "target": "gui/sprites/advancements/tab_above_left.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/advancements/tab_above_left_selected.png",
+   "vanilla_fill": 0.002
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png"
+   ],
+   "target": "gui/sprites/advancements/tab_above_middle.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/advancements/tab_above_middle_selected.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png"
+   ],
+   "target": "gui/sprites/advancements/tab_above_right.png",
+   "vanilla_fill": 0.004
+  },
+  {
+   "from": [
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/advancements/tab_above_right_selected.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png"
+   ],
+   "target": "gui/sprites/advancements/tab_below_left.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png",
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/advancements/tab_below_left_selected.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png"
+   ],
+   "target": "gui/sprites/advancements/tab_below_middle.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png",
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/advancements/tab_below_middle_selected.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png"
+   ],
+   "target": "gui/sprites/advancements/tab_below_right.png",
+   "vanilla_fill": 0.001
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png",
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/advancements/tab_below_right_selected.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png"
+   ],
+   "target": "gui/sprites/advancements/tab_left_bottom.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/advancements/tab_left_bottom_selected.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png"
+   ],
+   "target": "gui/sprites/advancements/tab_left_middle.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/advancements/tab_left_middle_selected.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png"
+   ],
+   "target": "gui/sprites/advancements/tab_left_top.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/advancements/tab_left_top_selected.png",
+   "vanilla_fill": 0.002
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png"
+   ],
+   "target": "gui/sprites/advancements/tab_right_bottom.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png",
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/advancements/tab_right_bottom_selected.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png"
+   ],
+   "target": "gui/sprites/advancements/tab_right_middle.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png",
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/advancements/tab_right_middle_selected.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png"
+   ],
+   "target": "gui/sprites/advancements/tab_right_top.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png",
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/advancements/tab_right_top_selected.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/widgets.png"
+   ],
+   "target": "gui/sprites/advancements/task_frame_obtained.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/widgets.png"
+   ],
+   "target": "gui/sprites/advancements/task_frame_unobtained.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/widgets.png"
+   ],
+   "target": "gui/sprites/advancements/title_box.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/bars.png"
+   ],
+   "target": "gui/sprites/boss_bar/blue_background.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/bars.png"
+   ],
+   "target": "gui/sprites/boss_bar/blue_progress.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/bars.png"
+   ],
+   "target": "gui/sprites/boss_bar/green_background.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/bars.png"
+   ],
+   "target": "gui/sprites/boss_bar/green_progress.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/bars.png"
+   ],
+   "target": "gui/sprites/boss_bar/notched_10_background.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/bars.png"
+   ],
+   "target": "gui/sprites/boss_bar/notched_10_progress.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/bars.png"
+   ],
+   "target": "gui/sprites/boss_bar/notched_12_background.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/bars.png"
+   ],
+   "target": "gui/sprites/boss_bar/notched_12_progress.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/bars.png"
+   ],
+   "target": "gui/sprites/boss_bar/notched_20_background.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/bars.png"
+   ],
+   "target": "gui/sprites/boss_bar/notched_20_progress.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/bars.png"
+   ],
+   "target": "gui/sprites/boss_bar/notched_6_background.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/bars.png"
+   ],
+   "target": "gui/sprites/boss_bar/notched_6_progress.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/bars.png"
+   ],
+   "target": "gui/sprites/boss_bar/pink_background.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/bars.png"
+   ],
+   "target": "gui/sprites/boss_bar/pink_progress.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/bars.png"
+   ],
+   "target": "gui/sprites/boss_bar/purple_background.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/bars.png"
+   ],
+   "target": "gui/sprites/boss_bar/purple_progress.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/bars.png"
+   ],
+   "target": "gui/sprites/boss_bar/red_background.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/bars.png"
+   ],
+   "target": "gui/sprites/boss_bar/red_progress.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/bars.png"
+   ],
+   "target": "gui/sprites/boss_bar/white_background.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/bars.png"
+   ],
+   "target": "gui/sprites/boss_bar/white_progress.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/bars.png"
+   ],
+   "target": "gui/sprites/boss_bar/yellow_background.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/bars.png"
+   ],
+   "target": "gui/sprites/boss_bar/yellow_progress.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/legacy_smithing.png"
+   ],
+   "target": "gui/sprites/container/anvil/error.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/bundle.png"
+   ],
+   "target": "gui/sprites/container/bundle/blocked_slot.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/bundle.png"
+   ],
+   "target": "gui/sprites/container/bundle/slot.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/legacy_smithing.png"
+   ],
+   "target": "gui/sprites/container/cartography_table/error.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/widgets.png"
+   ],
+   "target": "gui/sprites/container/cartography_table/locked.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/creative_inventory/tabs.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/scroller.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/creative_inventory/tabs.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/scroller_disabled.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/creative_inventory/tabs.png",
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_bottom_selected_1.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/creative_inventory/tabs.png",
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_bottom_selected_2.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/creative_inventory/tabs.png",
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_bottom_selected_3.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/creative_inventory/tabs.png",
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_bottom_selected_4.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/creative_inventory/tabs.png",
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_bottom_selected_5.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/creative_inventory/tabs.png",
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_bottom_selected_6.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/creative_inventory/tabs.png",
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_bottom_selected_7.png",
+   "vanilla_fill": 0.004
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png",
+    "gui/container/creative_inventory/tabs.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_bottom_unselected_1.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png",
+    "gui/container/creative_inventory/tabs.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_bottom_unselected_2.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png",
+    "gui/container/creative_inventory/tabs.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_bottom_unselected_3.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png",
+    "gui/container/creative_inventory/tabs.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_bottom_unselected_4.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png",
+    "gui/container/creative_inventory/tabs.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_bottom_unselected_5.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png",
+    "gui/container/creative_inventory/tabs.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_bottom_unselected_6.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png",
+    "gui/container/creative_inventory/tabs.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_bottom_unselected_7.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_top_selected_1.png",
+   "vanilla_fill": 0.004
+  },
+  {
+   "from": [
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_top_selected_2.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_top_selected_3.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_top_selected_4.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_top_selected_5.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_top_selected_6.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_top_selected_7.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png",
+    "gui/container/creative_inventory/tabs.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_top_unselected_1.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png",
+    "gui/container/creative_inventory/tabs.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_top_unselected_2.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png",
+    "gui/container/creative_inventory/tabs.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_top_unselected_3.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png",
+    "gui/container/creative_inventory/tabs.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_top_unselected_4.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png",
+    "gui/container/creative_inventory/tabs.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_top_unselected_5.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png",
+    "gui/container/creative_inventory/tabs.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_top_unselected_6.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png",
+    "gui/container/creative_inventory/tabs.png"
+   ],
+   "target": "gui/sprites/container/creative_inventory/tab_top_unselected_7.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/legacy_smithing.png"
+   ],
+   "target": "gui/sprites/container/grindstone/error.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/legacy_smithing.png"
+   ],
+   "target": "gui/sprites/container/horse/chest_slots.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/bundle.png"
+   ],
+   "target": "gui/sprites/container/horse/llama_armor_slot.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/bundle.png"
+   ],
+   "target": "gui/sprites/container/horse/saddle_slot.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/toasts.png"
+   ],
+   "target": "gui/sprites/container/inventory/effect_background_large.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/toasts.png"
+   ],
+   "target": "gui/sprites/container/inventory/effect_background_small.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/creative_inventory/tabs.png"
+   ],
+   "target": "gui/sprites/container/loom/scroller.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/creative_inventory/tabs.png"
+   ],
+   "target": "gui/sprites/container/loom/scroller_disabled.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/bundle.png"
+   ],
+   "target": "gui/sprites/container/slot.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/legacy_smithing.png"
+   ],
+   "target": "gui/sprites/container/smithing/error.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/creative_inventory/tabs.png"
+   ],
+   "target": "gui/sprites/container/stonecutter/scroller.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/creative_inventory/tabs.png"
+   ],
+   "target": "gui/sprites/container/stonecutter/scroller_disabled.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/villager2.png"
+   ],
+   "target": "gui/sprites/container/villager/experience_bar_background.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/villager2.png"
+   ],
+   "target": "gui/sprites/container/villager/experience_bar_current.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/legacy_smithing.png"
+   ],
+   "target": "gui/sprites/container/villager/out_of_stock.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/villager2.png"
+   ],
+   "target": "gui/sprites/container/villager/scroller.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/villager2.png"
+   ],
+   "target": "gui/sprites/container/villager/scroller_disabled.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/villager2.png"
+   ],
+   "target": "gui/sprites/container/villager/trade_arrow_out_of_stock.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/advancements/widgets.png"
+   ],
+   "target": "gui/sprites/hud/effect_background.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/widgets.png"
+   ],
+   "target": "gui/sprites/hud/hotbar.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/widgets.png"
+   ],
+   "target": "gui/sprites/hud/hotbar_offhand_left.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/widgets.png"
+   ],
+   "target": "gui/sprites/hud/hotbar_offhand_right.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/widgets.png"
+   ],
+   "target": "gui/sprites/hud/hotbar_selection.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/bars.png"
+   ],
+   "target": "gui/sprites/hud/jump_bar_cooldown.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/accessibility.png"
+   ],
+   "target": "gui/sprites/icon/accessibility.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/widgets.png"
+   ],
+   "target": "gui/sprites/icon/draft_report.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/widgets.png"
+   ],
+   "target": "gui/sprites/icon/language.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/icon/search.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/widgets.png"
+   ],
+   "target": "gui/sprites/notification/1.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/widgets.png"
+   ],
+   "target": "gui/sprites/notification/2.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/widgets.png"
+   ],
+   "target": "gui/sprites/notification/3.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/widgets.png"
+   ],
+   "target": "gui/sprites/notification/4.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/widgets.png"
+   ],
+   "target": "gui/sprites/notification/5.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/widgets.png"
+   ],
+   "target": "gui/sprites/notification/more.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/recipe_button.png"
+   ],
+   "target": "gui/sprites/recipe_book/button.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/recipe_button.png"
+   ],
+   "target": "gui/sprites/recipe_book/button_highlighted.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/recipe_book/overlay_recipe.png",
+   "vanilla_fill": 0.007
+  },
+  {
+   "from": [
+    "gui/recipe_button.png"
+   ],
+   "target": "gui/sprites/recipe_book/page_forward_highlighted.png",
+   "vanilla_fill": 0.472
+  },
+  {
+   "from": [
+    "gui/advancements/tabs.png",
+    "gui/container/creative_inventory/tabs.png"
+   ],
+   "target": "gui/sprites/recipe_book/tab.png",
+   "vanilla_fill": 0.016
+  },
+  {
+   "from": [
+    "gui/advancements/widgets.png"
+   ],
+   "target": "gui/sprites/recipe_book/tab_selected.png",
+   "vanilla_fill": 0.004
+  },
+  {
+   "from": [
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/social_interactions/background.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/social_interactions/mute_button.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/social_interactions/mute_button_highlighted.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/report_button.png"
+   ],
+   "target": "gui/sprites/social_interactions/report_button.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/report_button.png"
+   ],
+   "target": "gui/sprites/social_interactions/report_button_disabled.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/report_button.png"
+   ],
+   "target": "gui/sprites/social_interactions/report_button_highlighted.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/social_interactions/unmute_button.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/social_interactions.png"
+   ],
+   "target": "gui/sprites/social_interactions/unmute_button_highlighted.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/spectator_widgets.png"
+   ],
+   "target": "gui/sprites/spectator/close.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/spectator_widgets.png"
+   ],
+   "target": "gui/sprites/spectator/scroll_left.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/spectator_widgets.png"
+   ],
+   "target": "gui/sprites/spectator/scroll_right.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/spectator_widgets.png"
+   ],
+   "target": "gui/sprites/spectator/teleport_to_player.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/spectator_widgets.png"
+   ],
+   "target": "gui/sprites/spectator/teleport_to_team.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/stats_icons.png"
+   ],
+   "target": "gui/sprites/statistics/block_mined.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/stats_icons.png"
+   ],
+   "target": "gui/sprites/statistics/header.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/stats_icons.png"
+   ],
+   "target": "gui/sprites/statistics/item_broken.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/stats_icons.png"
+   ],
+   "target": "gui/sprites/statistics/item_crafted.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/stats_icons.png"
+   ],
+   "target": "gui/sprites/statistics/item_dropped.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/stats_icons.png"
+   ],
+   "target": "gui/sprites/statistics/item_picked_up.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/container/stats_icons.png"
+   ],
+   "target": "gui/sprites/statistics/item_used.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/toasts.png"
+   ],
+   "target": "gui/sprites/toast/advancement.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/toasts.png"
+   ],
+   "target": "gui/sprites/toast/mouse.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/toasts.png"
+   ],
+   "target": "gui/sprites/toast/movement_keys.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/toasts.png"
+   ],
+   "target": "gui/sprites/toast/recipe.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/toasts.png"
+   ],
+   "target": "gui/sprites/toast/recipe_book.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/toasts.png"
+   ],
+   "target": "gui/sprites/toast/right_click.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/toasts.png"
+   ],
+   "target": "gui/sprites/toast/social_interactions.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/toasts.png"
+   ],
+   "target": "gui/sprites/toast/system.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/toasts.png"
+   ],
+   "target": "gui/sprites/toast/tree.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/toasts.png"
+   ],
+   "target": "gui/sprites/toast/tutorial.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/widgets.png"
+   ],
+   "target": "gui/sprites/widget/button.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/widgets.png"
+   ],
+   "target": "gui/sprites/widget/button_disabled.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/widgets.png"
+   ],
+   "target": "gui/sprites/widget/button_highlighted.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/widgets.png"
+   ],
+   "target": "gui/sprites/widget/locked_button.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/widgets.png"
+   ],
+   "target": "gui/sprites/widget/locked_button_disabled.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/widgets.png"
+   ],
+   "target": "gui/sprites/widget/locked_button_highlighted.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/slider.png"
+   ],
+   "target": "gui/sprites/widget/slider.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/slider.png"
+   ],
+   "target": "gui/sprites/widget/slider_handle.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/slider.png"
+   ],
+   "target": "gui/sprites/widget/slider_handle_highlighted.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/slider.png"
+   ],
+   "target": "gui/sprites/widget/slider_highlighted.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/widgets.png"
+   ],
+   "target": "gui/sprites/widget/unlocked_button.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/widgets.png"
+   ],
+   "target": "gui/sprites/widget/unlocked_button_disabled.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/widgets.png"
+   ],
+   "target": "gui/sprites/widget/unlocked_button_highlighted.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/demo_background.png"
+   ],
+   "target": "gui/container/nautilus.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/demo_background.png"
+   ],
+   "target": "gui/sprites/friends/background.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/sprites/container/inventory/effect_background_large.png"
+   ],
+   "target": "gui/sprites/friends/toast_background.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/sprites/container/inventory/effect_background_large.png"
+   ],
+   "target": "gui/sprites/toast/now_playing.png",
+   "vanilla_fill": 0.0
+  },
+  {
+   "from": [
+    "gui/sprites/toast/system.png"
+   ],
+   "target": "gui/sprites/toast/system.png",
+   "vanilla_fill": 0.0
+  }
+ ],
+ "cut_failed": [
+  {
+   "target": "gui/sprites/widget/checkbox.png",
+   "why": "gui/checkbox.png isn't a whole multiple of vanilla's size"
+  },
+  {
+   "target": "gui/sprites/widget/checkbox_highlighted.png",
+   "why": "gui/checkbox.png isn't a whole multiple of vanilla's size"
+  },
+  {
+   "target": "gui/sprites/widget/checkbox_selected.png",
+   "why": "gui/checkbox.png isn't a whole multiple of vanilla's size"
+  },
+  {
+   "target": "gui/sprites/widget/checkbox_selected_highlighted.png",
+   "why": "gui/checkbox.png isn't a whole multiple of vanilla's size"
+  }
+ ],
+ "dropped_vanilla_copies": [],
+ "flags_carried": [],
+ "followed_vanilla": [],
+ "json_moved": [],
+ "model_renames": {
+  "block/bed": "block/trapped_chest",
+  "block/bee_nest": "block/bee_nest_empty",
+  "block/beehive": "block/beehive_empty",
+  "block/oak_sign": "block/trapped_chest",
+  "item/diamond_boots_diamond_darker_trim": "item/diamond_boots_diamond_trim",
+  "item/diamond_chestplate_diamond_darker_trim": "item/diamond_chestplate_diamond_trim",
+  "item/diamond_helmet_diamond_darker_trim": "item/diamond_helmet_diamond_trim",
+  "item/diamond_leggings_diamond_darker_trim": "item/diamond_leggings_diamond_trim",
+  "item/golden_boots_gold_darker_trim": "item/golden_boots_gold_trim",
+  "item/golden_chestplate_gold_darker_trim": "item/golden_chestplate_gold_trim",
+  "item/golden_helmet_gold_darker_trim": "item/golden_helmet_gold_trim",
+  "item/golden_leggings_gold_darker_trim": "item/golden_leggings_gold_trim",
+  "item/iron_boots_iron_darker_trim": "item/iron_boots_iron_trim",
+  "item/iron_chestplate_iron_darker_trim": "item/iron_chestplate_iron_trim",
+  "item/iron_helmet_iron_darker_trim": "item/iron_helmet_iron_trim",
+  "item/iron_leggings_iron_darker_trim": "item/iron_leggings_iron_trim",
+  "item/netherite_boots_netherite_darker_trim": "item/netherite_boots_netherite_trim",
+  "item/netherite_chestplate_netherite_darker_trim": "item/netherite_chestplate_netherite_trim",
+  "item/netherite_helmet_netherite_darker_trim": "item/netherite_helmet_netherite_trim",
+  "item/netherite_leggings_netherite_darker_trim": "item/netherite_leggings_netherite_trim"
+ },
+ "needs_art": [],
+ "retired_unused": [
+  "1.21: gui/stream_indicator.png",
+  "1.21: gui/tab_button.png",
+  "26.4: item/empty_armor_slot_shield.png",
+  "26.4: gui/sprites/container/bundle/blocked_slot.png",
+  "26.4: gui/sprites/container/bundle/slot.png",
+  "26.4: gui/sprites/container/horse/llama_armor_slot.png",
+  "26.4: gui/sprites/container/horse/saddle_slot.png"
+ ],
+ "texture_renames": {
+  "gui/sprites/container/inventory/effect_background_small": "gui/sprites/container/inventory/effect_background",
+  "gui/sprites/toast/social_interactions": "gui/sprites/pause_menu/feedback",
+  "gui/unseen_notification": "gui/sprites/icon/unseen_notification",
+  "item/empty_armor_slot_boots": "gui/sprites/container/slot/boots",
+  "item/empty_armor_slot_chestplate": "gui/sprites/container/slot/chestplate",
+  "item/empty_armor_slot_helmet": "gui/sprites/container/slot/helmet",
+  "item/empty_armor_slot_leggings": "gui/sprites/container/slot/leggings",
+  "item/empty_slot_amethyst_shard": "gui/sprites/container/slot/amethyst_shard",
+  "item/empty_slot_axe": "gui/sprites/container/slot/axe",
+  "item/empty_slot_diamond": "gui/sprites/container/slot/diamond",
+  "item/empty_slot_emerald": "gui/sprites/container/slot/emerald",
+  "item/empty_slot_hoe": "gui/sprites/container/slot/hoe",
+  "item/empty_slot_ingot": "gui/sprites/container/slot/ingot",
+  "item/empty_slot_lapis_lazuli": "gui/sprites/container/slot/lapis_lazuli",
+  "item/empty_slot_pickaxe": "gui/sprites/container/slot/pickaxe",
+  "item/empty_slot_quartz": "gui/sprites/container/slot/quartz",
+  "item/empty_slot_redstone_dust": "gui/sprites/container/slot/redstone_dust",
+  "item/empty_slot_shovel": "gui/sprites/container/slot/shovel",
+  "item/empty_slot_smithing_template_armor_trim": "gui/sprites/container/slot/smithing_template_armor_trim",
+  "item/empty_slot_smithing_template_netherite_upgrade": "gui/sprites/container/slot/smithing_template_netherite_upgrade",
+  "item/empty_slot_sword": "gui/sprites/container/slot/sword"
+ }
+}

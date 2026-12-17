@@ -1,0 +1,8 @@
+{
+    "parent": "block/observer",
+    "textures": {
+        "bottom": "block/observer_back_on",
+        "front": "unity:block/observer_front_on",
+        "glow": "unity:block/observer_front_on_glow"
+    }
+}
