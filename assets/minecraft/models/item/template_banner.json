@@ -1,4 +1,7 @@
 {
+    "textures": {
+        "particle": "block/oak_planks"
+    },
     "display": {
         "thirdperson_righthand": {
             "rotation": [0, -90, 0],

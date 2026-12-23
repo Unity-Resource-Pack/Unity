@@ -1,4 +1,7 @@
 {
+    "textures": {
+        "particle": "block/soul_sand"
+    },
     "display": {
         "gui": {
             "rotation": [30, -45, 0],

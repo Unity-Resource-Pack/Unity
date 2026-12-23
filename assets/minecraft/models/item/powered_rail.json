@@ -1,6 +1,7 @@
 {
 	"credit": "Made with Blockbench",
 	"textures": {
+		"particle": "block/powered_rail",
 		"1": "block/powered_rail"
 	},
 	"elements": [
