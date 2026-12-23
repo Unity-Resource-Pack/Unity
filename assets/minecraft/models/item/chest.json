@@ -1,5 +1,8 @@
 {
     "parent": "minecraft:item/template_chest",
+    "textures": {
+        "particle": "block/oak_planks"
+    },
     "display": {
         "gui": {
             "rotation": [30, -45, 0],

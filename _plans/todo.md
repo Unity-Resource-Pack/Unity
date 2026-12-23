@@ -19,10 +19,15 @@
 - [ ] code: Rabbits were redrawn by vanilla, Unity's 8 rabbit textures can't carry over
 - [ ] code: Bed sides and signs have a strip of vanilla wood the old layout didn't have
 - [x] code: Pre-existing broken refs: carrots_stage0-2 models, prismarine_bricks_alt5-7, ladder particle, crimson_boat oar
-- [ ] code: Jigsaw textures are 64x128 strips with no .mcmeta
+- [x] code: Jigsaw textures are 64x128 strips with no .mcmeta
+- [x] code: Bat and vex refitted to the current models, ghasts and spectral arrow repaired
+- [x] code: Broken copies of vanilla dropped (happy ghast, nautilus GUI, toasts, bee stinger, wolf collar, magma cube and more)
+- [x] code: Particle textures for rails, chest, heads and banners
+- [x] test: 60+ mobs with Unity on 26.3, no errors in the log
 - [x] code: enderman_eyes.png is 16-bit, re-save as 8-bit
 
 ## Later
+- [ ] idea: audit.py spots sheets still drawn for an old model (same size, wrong layout)
 - [ ] idea: Bring back the oak log alt CTM sheets from the 1.18 branch through ctm_to_fusion
 - [ ] idea: Delete orphan models and unused textures listed in the audit
 - [ ] idea: Cover the 1,000+ textures added since 1.21 (copper, pale oak, shelves, baby mobs)
