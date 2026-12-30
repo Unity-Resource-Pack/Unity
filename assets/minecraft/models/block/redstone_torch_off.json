@@ -1,6 +1,6 @@
 {
 	"credit": "Made with Blockbench",
-	"parent": "minecraft:block/template_torch_unlit",
+	"parent": "minecraft:block/template_torch",
 	"textures": {
 		"torch": "unity:block/redstone_torch_model_off"
 	},

@@ -1,7 +1,6 @@
 {
   "pack": {
     "description": "Experimental Beauty\n§r§bNow with more variants!",
-    "min_format": [97, 1],
-    "max_format": 104
+    "pack_format": 34
   }
 }

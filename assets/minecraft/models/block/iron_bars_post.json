@@ -28,5 +28,5 @@
             }
         }
     ],
-    "parent": "minecraft:block/template_bars_post"
+    "ambientocclusion": false
 }

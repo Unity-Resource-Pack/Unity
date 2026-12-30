@@ -30,11 +30,6 @@
             "rotation": [0, 225, 0],
             "translation": [0, 0, 0],
             "scale": [0.4, 0.4, 0.4]
-        },
-        "on_shelf": {
-            "rotation": [0, 180, 0],
-            "translation": [0, 0, 0],
-            "scale": [1, 1, 1]
         }
     }
 }
